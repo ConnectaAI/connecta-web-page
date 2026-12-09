@@ -147,8 +147,8 @@
 }
 
 .company-hero-wordmark-logo {
-  width: 112%;
-  max-width: none;
+  /* stays inside .company-hero-frame (1.25rem inset each side) */
+  width: calc(100% - 4.5rem);
   height: auto;
   color: var(--stone-900);
   filter: drop-shadow(0 0 70px rgba(37, 99, 235, 0.3));
@@ -160,6 +160,7 @@
 .company-hero-wordmark-mission {
   margin-top: 1.75rem;
   max-width: 30rem;
+  padding: 0 2.25rem;
   text-align: center;
   font-family: var(--font-display);
   font-style: italic;
@@ -232,9 +233,5 @@
 @media (max-width: 768px) {
   .company-hero {
     padding-top: 7rem;
-  }
-
-  .company-hero-wordmark-logo {
-    width: 150%;
   }
 }
