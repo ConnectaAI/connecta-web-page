@@ -7,9 +7,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
-const SITE_URL = 'https://connectaia.com';
 
-const { render, shellHead, PAGES, urlFor } = await import(
+const { render, shellHead, PAGES, urlFor, absoluteUrl } = await import(
   pathToFileURL(join(dist, 'server/entry-server.js')).href
 );
 const template = await readFile(join(dist, 'index.html'), 'utf8');
@@ -36,17 +35,29 @@ for (const page of PAGES.filter((p) => p.indexable)) {
 // Shell for unknown routes
 await writeFile(join(dist, '404.html'), fill('', shellHead(), 'es'));
 
-const loc = (path, lng) => {
-  const p = urlFor(path, lng);
-  return `${SITE_URL}${p === '/' ? '/' : p + '/'}`;
-};
+// Keep shared product links working on GitHub Pages, including section anchors.
+for (const lng of ['es', 'en']) {
+  const dir = join(dist, urlFor('/medassistant', lng));
+  const target = absoluteUrl('/business', lng);
+  await mkdir(dir, { recursive: true });
+  await writeFile(join(dir, 'index.html'), `<!doctype html>
+<html lang="${lng}">
+<meta charset="utf-8">
+<title>Connecta Business</title>
+<link rel="canonical" href="${target}">
+<script>location.replace("${target}" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript>
+<a href="${target}">Connecta Business</a>
+</html>`);
+}
+
 const entries = urls
   .map(({ page, lng }) => {
     const alts = ['es', 'en']
-      .map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${loc(page.path, l)}" />`)
-      .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${loc(page.path, 'es')}" />`)
+      .map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${absoluteUrl(page.path, l)}" />`)
+      .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${absoluteUrl(page.path, 'es')}" />`)
       .join('\n');
-    return `  <url>\n    <loc>${loc(page.path, lng)}</loc>\n${alts}\n  </url>`;
+    return `  <url>\n    <loc>${absoluteUrl(page.path, lng)}</loc>\n${alts}\n  </url>`;
   })
   .join('\n');
 await writeFile(

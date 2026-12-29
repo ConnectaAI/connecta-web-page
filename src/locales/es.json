@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Inicio",
-    "medassistant": "medassistant",
+    "business": "Business",
     "about": "Nosotros",
     "services": "Servicios",
     "getInTouch": "Contáctanos"
@@ -65,12 +65,12 @@
   },
   "products": {
     "title": "Nuestros productos",
-    "medassistant": {
-      "badge": "Medassistant",
+    "business": {
+      "badge": "Connecta Business",
       "title": "Software para clínicas de salud",
-      "description": "Medassistant le da a doctores y administradores el control de su operación. Desde cobrar a pacientes, generar facturas, gestionar pagos, y dar seguimiento, todo en un solo lugar.",
-      "cta": "Visita Medassistant",
-      "mockupCaption": "Medassistant — vista previa del panel"
+      "description": "Connecta Business le da a doctores y administradores el control de su operación. Desde cobrar a pacientes, generar facturas, gestionar pagos, y dar seguimiento, todo en un solo lugar.",
+      "cta": "Visita Connecta Business",
+      "mockupCaption": "Connecta Business — vista previa del panel"
     }
   },
   "hero": {
@@ -79,13 +79,13 @@
     "titleLine2": "en un solo lugar",
     "subtitle": "Administra citas, pacientes, ventas y más.",
     "cta": "Solicitar Demo",
-    "ctaSecondary": "Conocer más",
+    "ctaSecondary": "Iniciar sesión",
     "feature1": "Fácil de usar",
     "feature2": "Configúralo en 5 minutos",
     "imageAlt": "Doctora usando tablet en una clínica moderna y luminosa"
   },
   "preview": {
-    "title": "Medassistant",
+    "title": "Connecta Business",
     "description": "Una interfaz pensada para el día a día.",
     "imageAlt": "Vista previa del Dashboard de Connecta"
   },
@@ -180,9 +180,9 @@
       "title": "Connecta — Software a medida y soluciones con IA en Guatemala",
       "description": "Construimos el software que transforma tu operación: desarrollo web, integración de IA, análisis de datos y apps a la medida para empresas."
     },
-    "medassistant": {
-      "title": "MedAssistant — Software de gestión para clínicas | Connecta",
-      "description": "Administra tu clínica y toma decisiones inteligentes con MedAssistant. Todo integrado, todo simple. Solicita una demo."
+    "business": {
+      "title": "Connecta Business — Software de gestión para clínicas",
+      "description": "Administra tu clínica y toma decisiones inteligentes con Connecta Business. Todo integrado, todo simple. Solicita una demo."
     },
     "privacy": {
       "title": "Política de privacidad | Connecta",

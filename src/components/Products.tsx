@@ -16,11 +16,11 @@ function Products() {
         </Reveal>
 
         <Reveal delay={0.1} className="product-feature">
-          <span className="product-feature-badge">{t('products.medassistant.badge')}</span>
-          <h3 className="product-feature-huge">{t('products.medassistant.title')}</h3>
-          <p className="product-feature-sub">{t('products.medassistant.description')}</p>
-          <Link to={localizedPath('/medassistant', i18n.language === 'en' ? 'en' : 'es')} className="product-feature-link">
-            {t('products.medassistant.cta')}
+          <span className="product-feature-badge">{t('products.business.badge')}</span>
+          <h3 className="product-feature-huge">{t('products.business.title')}</h3>
+          <p className="product-feature-sub">{t('products.business.description')}</p>
+          <Link to={localizedPath('/business', i18n.language === 'en' ? 'en' : 'es')} className="product-feature-link">
+            {t('products.business.cta')}
             <span className="product-feature-link-arrow">→</span>
           </Link>
 
@@ -28,7 +28,7 @@ function Products() {
             <div className="product-feature-float">
               <img src={dashboardImage} alt="" className="product-feature-image" />
             </div>
-            <span className="product-feature-caption">{t('products.medassistant.mockupCaption')}</span>
+            <span className="product-feature-caption">{t('products.business.mockupCaption')}</span>
           </div>
         </Reveal>
       </div>

@@ -1,13 +1,13 @@
 export type Lang = 'es' | 'en';
 
-export const SITE_URL = 'https://connectaia.com';
+export const SITE_URL = 'https://connecta.gt';
 export const LANGS: Lang[] = ['es', 'en'];
 
 // Spanish is the default language and lives at the root; English lives
 // under /en. `indexable: false` pages would be served client-side only.
 export const PAGES = [
   { path: '/', key: 'home', indexable: true },
-  { path: '/medassistant', key: 'medassistant', indexable: true },
+  { path: '/business', key: 'business', indexable: true },
   { path: '/privacidad', key: 'privacy', indexable: true },
   { path: '/terminos', key: 'terms', indexable: true },
 ] as const;
@@ -23,13 +23,13 @@ export function langFromPath(pathname: string): Lang {
   return p === '/en' || p.startsWith('/en/') ? 'en' : 'es';
 }
 
-// '/en/medassistant/' -> '/medassistant'
+// '/en/business/' -> '/business'
 export function stripLang(pathname: string): string {
   const p = trimSlash(pathname).replace(/^\/en(?=\/|$)/, '');
   return p || '/';
 }
 
-// ('/medassistant', 'en') -> '/en/medassistant'
+// ('/business', 'en') -> '/en/business'
 export function localizedPath(pathname: string, lng: Lang): string {
   const base = stripLang(pathname);
   if (lng === 'es') return base;
