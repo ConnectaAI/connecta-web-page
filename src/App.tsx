@@ -15,12 +15,12 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<CompanyHome />} />
-          <Route path="/medassistant" element={<Home />} />
+          <Route path="/business" element={<Home />} />
           <Route path="/privacidad" element={<LegalPage kind="privacy" />} />
           <Route path="/terminos" element={<LegalPage kind="terms" />} />
           {/* English lives under /en (see src/lib/routes.ts) */}
           <Route path="/en" element={<CompanyHome />} />
-          <Route path="/en/medassistant" element={<Home />} />
+          <Route path="/en/business" element={<Home />} />
           <Route path="/en/privacidad" element={<LegalPage kind="privacy" />} />
           <Route path="/en/terminos" element={<LegalPage kind="terms" />} />
         </Routes>

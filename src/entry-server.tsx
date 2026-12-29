@@ -6,6 +6,7 @@ import { PAGES, langFromPath, localizedPath, type Lang } from './lib/routes'
 import { headToHtml, seoFor } from './lib/seo'
 
 export { PAGES }
+export { absoluteUrl } from './lib/routes'
 
 export function render(pathname: string) {
   const lng = langFromPath(pathname)

@@ -19,10 +19,19 @@ Outputs a production build to `dist/`.
 
 ## Deployment
 
-The site is published via GitHub Pages, served from the `gh-pages` branch at
-the custom domain `connectaia.com`.
+The production build targets `connecta.gt` on GitHub Pages. The product
+pages at `/business/` and `/en/business/` link to the DigitalOcean app at
+`business.connecta.gt`. The build also generates redirects for the former
+`/medassistant/` paths.
 
-To deploy the current `main` branch:
+**First deployment on the new domain** — Publishing this build changes the
+Pages custom domain. Keep the existing site on `connectaia.com` until Cloudflare
+is active for `connecta.gt` and the GoDaddy forwarding change is coordinated.
+Claim the domain in GitHub Pages before pointing the apex and `www` records
+at GitHub. Confirm HTTPS for both hosts and preserve the mail and application
+records on the old domain.
+
+To deploy the checked-out version from `main`, run
 
 ```bash
 npm run deploy
@@ -34,4 +43,4 @@ serves automatically. There's no need to switch branches or push manually —
 `main` stays the source branch, `gh-pages` stays the built output.
 
 GitHub Pages settings (Settings → Pages) must have the source branch set to
-`gh-pages` and the custom domain set to `connectaia.com`.
+`gh-pages` and the custom domain set to `connecta.gt`.

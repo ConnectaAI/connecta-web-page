@@ -58,7 +58,7 @@ function Navbar() {
     }
 
     // A hero declares its own theme via data-navbar-theme (defaults to dark
-    // if unset, matching medassistant's Hero). A light hero never needs the
+    // if unset, matching the Business hero). A light hero never needs the
     // transparent/white-text treatment — stay on the opaque light theme for
     // its entire scroll range, no observer needed.
     if (heroEl.dataset.navbarTheme === 'light') {
@@ -126,11 +126,11 @@ function Navbar() {
           </li>
           <li>
             <Link
-              to={localizedPath('/medassistant', lng)}
-              className={basePath === '/medassistant' ? 'active' : ''}
+              to={localizedPath('/business', lng)}
+              className={basePath === '/business' ? 'active' : ''}
               onClick={closeMenu}
             >
-              {t('nav.medassistant')}
+              {t('nav.business')}
             </Link>
           </li>
           <li className="nav-cta-mobile-item">

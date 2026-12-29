@@ -35,14 +35,6 @@ function Hero() {
   const { t } = useTranslation();
   const shouldReduceMotion = useReducedMotion();
 
-  const scrollToPreview = (e: MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
-    const element = document.getElementById('preview');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
   const scrollToContact = (e: MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
     const element = document.getElementById('contact');
@@ -74,7 +66,7 @@ function Hero() {
               {t('hero.cta')}
               <span className="hero-btn-arrow">→</span>
             </a>
-            <a className="hero-btn hero-btn-secondary" onClick={scrollToPreview}>
+            <a className="hero-btn hero-btn-secondary" href="https://business.connecta.gt/">
               {t('hero.ctaSecondary')}
             </a>
           </m.div>
