@@ -59,7 +59,7 @@ export default function Management({ index, go }: { index: number; go: (i: numbe
         />
       </svg>
       <div className="bar">
-        <img alt="Connecta" src="/business-assets/connecta-simbolo-una-tinta-anil.svg" />
+        <img alt="Connecta" src="/brand/connecta-simbolo-una-tinta-anil.svg" />
         <small>{t('example')} · 024</small>
       </div>
       <div className="detail">

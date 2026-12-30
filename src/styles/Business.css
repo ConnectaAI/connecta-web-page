@@ -1,36 +1,18 @@
 /* Business typography and shared controls */
-@font-face {
-  font-family: FD;
-  src: url('/business-assets/fonts/FunnelDisplay-SemiBold.ttf');
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: FS;
-  src: url('/business-assets/fonts/FunnelSans-Regular.ttf');
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: FS;
-  src: url('/business-assets/fonts/FunnelSans-SemiBold.ttf');
-  font-weight: 600;
-  font-display: swap;
-}
 @media (min-width: 651px) {
   :root:has(.business) {
     font-size: clamp(12px, 1.29vw, 19px);
   }
 }
 .business {
-  --i: #17186b;
-  --r: #e5173f;
-  --wash: #d3d7fb;
+  --i: var(--connecta-anil);
+  --r: var(--connecta-grana);
+  --wash: var(--connecta-anil-claro);
   --line: #e3e3ec;
   --mut: #66667d;
   --soft: #f6f6fa;
   --curve: cubic-bezier(0.22, 0.77, 0.16, 1);
-  --font-ui: FS, sans-serif;
+  --font-ui: var(--connecta-textos);
   --primary-color: var(--i);
   color-scheme: light;
 }
@@ -61,8 +43,7 @@
 .business {
   margin: 0;
   font:
-    400 1rem/1.45 FS,
-    sans-serif;
+    400 1rem/1.45 var(--connecta-textos);
   color: var(--i);
   -webkit-font-smoothing: antialiased;
 }
@@ -76,8 +57,7 @@
 .business h2,
 .business h3 {
   font:
-    600 3.33rem/0.99 FD,
-    sans-serif;
+    600 3.33rem/0.99 var(--connecta-titulos);
   letter-spacing: -0.049em;
   text-wrap: balance;
 }
@@ -143,59 +123,25 @@
   background: var(--i);
   color: white;
 }
-.business header,
-.business .links,
-.business .actions,
 .business .row,
 .business .bar,
 .business .tags,
-.business .business-footer-bar,
 .business .titlebar {
   display: flex;
   align-items: center;
 }
-.business header,
 .business .bar,
-.business .business-footer-bar,
 .business .titlebar {
   justify-content: space-between;
-}
-.business header {
-  padding: 1.65rem 0;
-}
-.business header a,
-.business .business-footer-bar a {
-  font-weight: 600;
-  font-size: 0.9rem;
 }
 .business .logo {
   width: 11rem;
   min-width: 104px;
 }
-.business .actions {
-  gap: 1.38rem;
-}
-.business .login {
-  border: 1.5px solid var(--i);
-  white-space: nowrap;
-  padding: 0.54rem 1rem;
-  border-radius: 2rem;
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-.business .login:hover {
-  background: var(--i);
-  color: white;
-  text-decoration: none;
-}
 .business .arr {
   height: 1.15em;
   width: 1.15em;
   flex: none;
-}
-.business .up {
-  transform: rotate(-45deg);
 }
 .business .split {
   display: grid;
@@ -397,18 +343,6 @@
 .business .closing .btn {
   margin-top: 1.7rem;
 }
-.business .business-footer-bar {
-  border-top: 1px solid #ffffff36;
-  padding-top: 1.8rem;
-  margin-top: 3.6rem;
-  gap: 1.6rem;
-}
-.business .links {
-  gap: 1.65rem;
-}
-.business .business-footer-bar .logo {
-  width: 9rem;
-}
 .business .closing h2 {
   max-width: 13em;
 }
@@ -506,8 +440,7 @@
   .business .event,
   .business .tags button,
   .business .take,
-  .business small,
-  .business .business-footer-bar a {
+  .business small {
     font-size: 0.91rem;
   }
 }
@@ -517,27 +450,6 @@
   }
   .business .logo {
     width: 8.1rem;
-  }
-  .business header {
-    padding: 0.85rem 0;
-  }
-  .business header .logo {
-    width: clamp(6.5rem, 33vw, 8.1rem);
-  }
-  .business .actions {
-    gap: clamp(0.35rem, 2vw, 1rem);
-  }
-  .business .actions a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 2.65rem;
-    min-width: 2.25rem;
-    font-size: 0.875rem;
-  }
-  .business .login {
-    padding: 0.5rem 0.8rem;
-    gap: 0.35rem;
   }
   .business .split,
   .business .closing .split {
@@ -592,25 +504,8 @@
   .business .event {
     font-size: 0.9rem;
   }
-  .business .business-footer-bar,
-  .business .links {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-  .business .business-footer-bar {
-    margin-top: 2.5rem;
-  }
-  .business .business-footer-bar .logo {
-    margin-bottom: 0.75rem;
-  }
   .business .closing {
     padding-bottom: 2.25rem;
-  }
-}
-@media (max-width: 360px) {
-  .business .login svg {
-    display: none;
   }
 }
 @media (min-width: 651px) {
@@ -633,7 +528,7 @@
   }
 }
 @media (max-width: 650px) {
-  .business .person-name {
+  .business .meta .person-name {
     display: none;
   }
   .business #mobilePerson {
@@ -642,8 +537,7 @@
     border: none;
     color: var(--i);
     font:
-      600 1rem FS,
-      sans-serif;
+      600 1rem var(--connecta-textos);
     min-width: 8.3rem;
     max-width: 100%;
     margin-left: -0.25rem;
@@ -954,7 +848,7 @@
   margin: 1.2rem 0;
 }
 .business .outstanding b {
-  font: 600 1.9rem FD;
+  font: 600 1.9rem var(--connecta-titulos);
   letter-spacing: -0.05em;
 }
 .business .payOptions {
@@ -1835,7 +1729,7 @@
 }
 .business .visitWeek b {
   display: block;
-  font: 600 1.38rem/1.2 FD;
+  font: 600 1.38rem/1.2 var(--connecta-titulos);
   margin-top: 0.2rem;
 }
 .business .visitWeek button[aria-pressed='true'],
@@ -1894,7 +1788,7 @@
   transform: translateX(0.18em);
 }
 .business .visitTimes button {
-  font: 600 1.14rem/1 FS;
+  font: 600 1.14rem/1 var(--connecta-textos);
   padding: 1.12rem 0;
 }
 .business .reviewInfo {
@@ -1903,7 +1797,7 @@
 }
 .business .reviewInfo strong {
   display: block;
-  font: 600 2rem/1.18 FD;
+  font: 600 2rem/1.18 var(--connecta-titulos);
   letter-spacing: -0.03em;
   margin: 0.17rem 0;
 }
@@ -1936,7 +1830,7 @@
 }
 .business .dateIcon strong {
   display: block;
-  font: 600 2.18rem/1.45 FD;
+  font: 600 2.18rem/1.45 var(--connecta-titulos);
 }
 .business .dateIcon svg {
   position: absolute;
@@ -2110,23 +2004,21 @@
 }
 .business .contact-form {
   gap: 0.8rem;
-  margin: 0;
 }
-.business dialog label {
-  margin: 0;
-  color: var(--i);
-}
-.business .contact-form .contact-submit-btn {
+.business .contact-form .pill {
+  justify-content: center;
+  padding: 15px 24px;
   background: var(--i);
   color: white;
-  padding: 0.88rem 1.4rem;
   font-weight: 600;
-  box-shadow: none;
 }
-.business .contact-form .form-field textarea {
+.business .contact-form .pill:hover {
+  background: var(--i);
+}
+.business .contact-form textarea {
   min-height: 6rem;
 }
-.business .contact-form .form-field :is(input, textarea)::placeholder {
+.business .contact-form ::placeholder {
   color: var(--mut);
 }
 @media (prefers-reduced-motion: reduce) {
@@ -2145,4 +2037,28 @@
   .business .inbox {
     transform: none;
   }
+}
+
+/* Hero: fills the screen and lets the boxes hang from its top edge, behind the shared bar */
+.business #inicio {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+@media (min-width: 651px) {
+  .business #inicio {
+    min-height: min(100svh, 72vw);
+  }
+  .business .leadHero {
+    padding-top: clamp(118px, 17svh, 190px);
+  }
+}
+@media (max-width: 650px) {
+  .business .switchboard .scene svg {
+    margin-top: calc(66px - 62%);
+  }
+}
+.business .closing {
+  padding-bottom: 5rem;
 }

@@ -1,6 +1,7 @@
 import { useState, ChangeEvent, FormEvent } from 'react';
 import { useTranslation } from 'react-i18next';
-import { m } from 'motion/react';
+import { Arrow } from './business/Icons';
+import '../styles/ContactForm.css';
 
 interface FormData {
   name: string;
@@ -85,13 +86,30 @@ export default function ContactForm({ demo = false }: { demo?: boolean }) {
     }
   };
 
+  const message = (
+    <div className="form-field form-field-message">
+      <label htmlFor="message">{t('contact.form.message')}</label>
+      <textarea
+        id="message"
+        rows={demo ? 5 : 2}
+        placeholder={t(demo ? 'business.messagePlaceholder' : 'contact.form.messagePlaceholder')}
+        value={formData.message}
+        onChange={handleChange}
+        required
+        disabled={isLoading}
+      />
+    </div>
+  );
+
   return (
     <form className="contact-form" onSubmit={handleSubmit}>
+      {!demo && message}
       <div className="form-field">
         <label htmlFor="name">{t('contact.form.name')}</label>
         <input
           type="text"
           id="name"
+          autoComplete="name"
           placeholder={t('contact.form.namePlaceholder')}
           value={formData.name}
           onChange={handleChange}
@@ -104,39 +122,24 @@ export default function ContactForm({ demo = false }: { demo?: boolean }) {
         <input
           type="email"
           id="email"
-          placeholder={t(demo ? 'business.emailPlaceholder' : 'contact.form.emailPlaceholder')}
+          autoComplete="email"
+          placeholder={t('contact.form.emailPlaceholder')}
           value={formData.email}
           onChange={handleChange}
           required
           disabled={isLoading}
         />
       </div>
-      <div className="form-field">
-        <label htmlFor="message">{t('contact.form.message')}</label>
-        <textarea
-          id="message"
-          rows={5}
-          placeholder={t(demo ? 'business.messagePlaceholder' : 'contact.form.messagePlaceholder')}
-          value={formData.message}
-          onChange={handleChange}
-          required
-          disabled={isLoading}
-        />
-      </div>
+      {demo && message}
       {status.message && (
-        <div role="status" className={`form-alert form-alert-${status.type}`}>
+        <div role="status" className="form-alert">
           {status.message}
         </div>
       )}
-      <m.button
-        type="submit"
-        className="contact-submit-btn"
-        disabled={isLoading}
-        whileTap={{ scale: 0.97 }}
-      >
+      <button type="submit" className="pill" disabled={isLoading}>
         {isLoading ? t('contact.form.sending') : t(demo ? 'business.demo' : 'contact.form.submit')}
-        <span className="btn-arrow">→</span>
-      </m.button>
+        <Arrow />
+      </button>
     </form>
   );
 }

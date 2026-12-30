@@ -1,18 +1,21 @@
-import CompanyHero from './CompanyHero';
-import WhatWeDo from './WhatWeDo';
-import WhoWeAre from './WhoWeAre';
-import Products from './Products';
-import Contact from './Contact';
+import Hero from './home/Hero';
+import Services from './home/Services';
+import Business from './home/Business';
+import Process from './home/Process';
+import Studio from './home/Studio';
+import Contact from './home/Contact';
+import '../styles/Home.css';
 
 function CompanyHome() {
   return (
-    <>
-      <CompanyHero />
-      <WhatWeDo />
-      <WhoWeAre />
-      <Products />
+    <main className="home">
+      <Hero />
+      <Services />
+      <Business />
+      <Process />
+      <Studio />
       <Contact />
-    </>
+    </main>
   );
 }
 

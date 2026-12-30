@@ -1,76 +1,65 @@
 {
   "nav": {
-    "home": "Inicio",
     "business": "Business",
-    "about": "Nosotros",
-    "services": "Servicios",
-    "getInTouch": "Contáctanos"
+    "login": "Iniciar sesión",
+    "lang": "Cambiar a inglés",
+    "home": "Connecta, inicio",
+    "menu": "Principal"
   },
-  "companyHero": {
-    "corner": "Guatemala, C.A.",
-    "mission": "Construimos el software que transforma tu operación.",
-    "scrollCue": "Conocer más"
-  },
-  "whatWeDo": {
-    "label": "Qué hacemos",
-    "question": "¿Qué hacemos?",
-    "title": "De software a medida a productos impulsados por IA",
-    "description": "Ayudamos a las empresas a adoptar IA, y construimos el software que la hace utilizable — desde cero cuando no existe nada todavía, o integrada en lo que ya tienen.",
-    "items": {
-      "software": {
-        "title": "Desarrollo web",
-        "headline": "Construimos plataformas web a la medida",
-        "description": "Desde crear tu sitio web hasta herramientas web que te permitirán dar un mejor servicio y modernizar tu empresa."
+  "home": {
+    "title": "Tecnología a tu ritmo.",
+    "text": "Creamos software a medida, apps y soluciones con IA para empresas. Desde Guatemala.",
+    "cta": "Cuéntanos tu proyecto",
+    "sound": "Sonido de marimba",
+    "services": {
+      "title": "Qué hacemos",
+      "web": {
+        "title": "Web",
+        "text": "Desde tu sitio hasta las plataformas internas con las que trabaja tu equipo."
       },
       "ai": {
-        "title": "Integración de IA",
-        "headline": "Construimos soluciones con IA",
-        "description": "Te ayudamos a integrar IA en tus procesos, automatizando tareas y acelarando tu empresa, implementa las herramientas más nuevas del mercado."
+        "title": "Inteligencia artificial",
+        "text": "Asistentes y automatizaciones que se encargan de las tareas repetitivas."
       },
       "data": {
-        "title": "Análisis de datos",
-        "headline": "Construimos decisiones basadas en datos",
-        "description": "Te ayudamos a tromar decisiones basads en datos, organizamos y transormamos la información en insights que te permitirán comprender mejor al mercado."
+        "title": "Datos",
+        "text": "Reunimos tu información para que decidas con números claros."
       },
       "apps": {
         "title": "Apps",
-        "headline": "Construimos aplicaciones a la medida",
-        "description": "Trabaja desde cualquier lugar desde la palma de tu mano, construimos apps adaptadas a tus necesidades y a tu negocio."
-      }
-    }
-  },
-  "whoWeAre": {
-    "eyebrow": "Quiénes somos",
-    "headline": "Desde la ciudad donde crecimos.",
-    "body": "Fundamos Connecta en la Ciudad de Guatemala para crear la tecnología que siempre quisimos que existiera. Creemos en el talento de la región, y la capacidad para desarrollar tecnología de punta, integrado en cada producto que construimos.",
-    "coordinates": "14.6349° N, 90.5069° O",
-    "city": "Ciudad de Guatemala",
-    "tenets": {
-      "design": {
-        "title": "Diseño",
-        "description": "El diseño transforma nuestra tecnología en las herramientas que querrás utilizar todos los días."
-      },
-      "stateOfTheArt": {
-        "title": "Innovación",
-        "description": "Creemos en la innovación como base fundamental para el desarrollo."
-      },
-      "unique": {
-        "title": "Experiencias únicas",
-        "description": "Desde una interfaz intuitiva, creamos tecnología a la medida que se siente única y funciona, desde el primer día."
+        "text": "Tu operación en el teléfono, donde estén tu equipo y tus clientes."
       }
     },
-    "founders": {
-      "role": "Cofundador"
-    }
-  },
-  "products": {
-    "title": "Nuestros productos",
     "business": {
-      "badge": "Connecta Business",
-      "title": "Software para clínicas de salud",
-      "description": "Connecta Business le da a doctores y administradores el control de su operación. Desde cobrar a pacientes, generar facturas, gestionar pagos, y dar seguimiento, todo en un solo lugar.",
-      "cta": "Visita Connecta Business",
-      "mockupCaption": "Connecta Business — vista previa del panel"
+      "text": "Atiende por WhatsApp con un asistente de IA y gestiona clientes, facturas, pagos y citas en un solo lugar.",
+      "cta": "Conoce Business"
+    },
+    "process": {
+      "title": "Cómo trabajamos",
+      "understand": {
+        "title": "Entender",
+        "text": "Escuchamos cómo trabajas y qué te frena."
+      },
+      "identify": {
+        "title": "Identificar",
+        "text": "Buscamos dónde se pierde tiempo."
+      },
+      "propose": {
+        "title": "Proponer",
+        "text": "Te mostramos una solución a tu medida."
+      },
+      "build": {
+        "title": "Implementar juntos",
+        "text": "La ponemos a andar con tu equipo."
+      }
+    },
+    "studio": {
+      "title": "Desde la ciudad donde crecimos.",
+      "text": "Fundamos Connecta en la Ciudad de Guatemala para crear la tecnología que siempre quisimos que existiera."
+    },
+    "contact": {
+      "title": "¿Qué tarea te quita más tiempo?",
+      "email": "También puedes escribirnos a"
     }
   },
   "hero": {
@@ -145,33 +134,20 @@
     }
   },
   "contact": {
-    "label": "Contáctanos",
-    "title": "¿Listo para transformar tu operación?",
-    "description": "Llena el formulario y nos pondremos en contacto contigo,",
-    "emailNote": "o envíanos un correo a:",
-    "socials": {
-      "label": "Síguenos",
-      "facebook": "Síguenos en Facebook",
-      "instagram": "Síguenos en Instagram",
-      "linkedin": "Síguenos en LinkedIn"
-    },
     "form": {
       "name": "Nombre",
-      "namePlaceholder": "Juan Pérez",
-      "email": "Email",
-      "emailPlaceholder": "juan@clinica.com",
-      "message": "Mensaje",
-      "messagePlaceholder": "Cuéntanos sobre tu clínica...",
-      "submit": "Enviar Mensaje",
-      "sending": "Enviando...",
-      "success": "¡Gracias! Su mensaje ha sido enviado exitosamente.",
-      "error": "¡Ups! Algo salió mal. Por favor, inténtelo de nuevo."
+      "namePlaceholder": "Ana López",
+      "email": "Correo",
+      "emailPlaceholder": "ana@negocio.com",
+      "message": "Cuéntanos",
+      "messagePlaceholder": "Pasar pedidos de WhatsApp a Excel…",
+      "submit": "Enviar",
+      "sending": "Enviando…",
+      "success": "¡Gracias! Recibimos tu mensaje y te escribiremos pronto.",
+      "error": "No pudimos enviar tu mensaje. Inténtalo de nuevo."
     }
   },
   "footer": {
-    "tagline": "Una empresa de tecnología.",
-    "madeIn": "Hecho en Guatemala",
-    "rights": "Todos los derechos reservados.",
     "privacy": "Política de privacidad",
     "terms": "Términos de servicio"
   },
@@ -194,7 +170,6 @@
     }
   },
   "business": {
-    "login": "Iniciar sesión",
     "lead": "De la consulta",
     "start": "al cobro.",
     "subtitle": "Atiende por WhatsApp con un asistente de IA y gestiona tus clientes, facturas y pagos en una sola plataforma.",
@@ -239,9 +214,6 @@
     "whatsAssistant": "WhatsApp · Asistente",
     "back": "Atrás",
     "closing": "Tu negocio con Connecta Business",
-    "privacy": "Política de privacidad",
-    "terms": "Términos de servicio",
-    "emailPlaceholder": "ana@negocio.com",
     "messagePlaceholder": "Me interesa conocer…",
     "demoText": "Cuéntanos qué te gustaría gestionar con Connecta Business.",
     "clientsLead": "Conoce a",
@@ -262,7 +234,6 @@
     "reply2": "Puedes visitar nuestro taller. ¿Te comparto la ubicación?",
     "question3": "¿Puedo recoger mi pedido hoy?",
     "reply3": "Te paso con el equipo para que revise tu pedido.",
-    "lang": "Cambiar a inglés",
     "close": "Cerrar",
     "functions": "Funciones de Connecta Business",
     "take": "Tomar conversación",

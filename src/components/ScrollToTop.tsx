@@ -11,7 +11,7 @@ function ScrollToTop() {
     // Honor in-page anchors (e.g. /privacidad#eliminacion-de-datos).
     const target = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
     if (target) target.scrollIntoView();
-    else window.scrollTo(0, 0);
+    else window.scrollTo({ top: 0, behavior: 'instant' });
   }, [pathname, hash]);
 
   return null;

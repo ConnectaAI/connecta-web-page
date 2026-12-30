@@ -1,8 +1,5 @@
 import { useState, type CSSProperties } from 'react';
-import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { localizedPath, langFromPath } from '../../lib/routes';
-import { businessUrl } from './links';
 import { Arrow } from './Icons';
 
 const symbols = [
@@ -26,29 +23,10 @@ const features = ['', 'clients', 'invoices', 'payments'];
 
 export default function BusinessHero({ request }: { request: () => void }) {
   const { t } = useTranslation(undefined, { keyPrefix: 'business' });
-  const { pathname, search, hash } = useLocation();
-  const lang = langFromPath(pathname);
-  const other = lang === 'es' ? 'en' : 'es';
   const [feature, choose] = useState(0);
   const current = features[feature];
   return (
-    <section id="inicio" className="ink">
-      <div className="paper">
-        <header className="wrap">
-          <Link to={localizedPath('/', lang)}>
-            <img className="logo" alt="Connecta" src="/business-assets/connecta-horizontal-color.svg" />
-          </Link>
-          <nav className="actions">
-            <Link to={localizedPath(pathname, other) + search + hash} aria-label={t('lang')} hrefLang={other}>
-              {other.toUpperCase()}
-            </Link>
-            <a className="login" href={businessUrl} target="_blank" rel="noopener">
-              {t('login')}
-              <Arrow up />
-            </a>
-          </nav>
-        </header>
-      </div>
+    <section id="inicio" className="ink" data-bar="light">
       <div className="wrap split hero">
         <div className="leadHero" aria-live="polite">
           <div className="product">Connecta Business</div>

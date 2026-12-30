@@ -1,76 +1,65 @@
 {
   "nav": {
-    "home": "Home",
     "business": "Business",
-    "about": "About",
-    "services": "Services",
-    "getInTouch": "Get in touch"
+    "login": "Sign in",
+    "lang": "Switch to Spanish",
+    "home": "Connecta, home",
+    "menu": "Main"
   },
-  "companyHero": {
-    "corner": "Guatemala, C.A.",
-    "mission": "The software that makes companies run smarter.",
-    "scrollCue": "Learn more"
-  },
-  "whatWeDo": {
-    "label": "What we do",
-    "question": "What we do?",
-    "title": "From custom software to AI-driven products",
-    "description": "We help companies adopt AI, and we build the software that makes it usable — from the ground up when nothing exists yet, or woven into what's already there.",
-    "items": {
-      "software": {
-        "title": "Web development",
-        "headline": "We build custom web platforms",
-        "description": "From building your website to bring you closer to your customers, to web tools that let you modernize your operation."
+  "home": {
+    "title": "Technology in tune with you.",
+    "text": "We build custom software, apps and AI solutions for businesses. From Guatemala.",
+    "cta": "Start a project",
+    "sound": "Marimba sound",
+    "services": {
+      "title": "What we do",
+      "web": {
+        "title": "Web",
+        "text": "From your website to the internal platforms your team works with."
       },
       "ai": {
-        "title": "AI integration",
-        "headline": "We build AI-powered solutions",
-        "description": "We help companies adopt AI inside the services and workflows they already use, use AI to automate the manual processes slowing them down."
+        "title": "Artificial intelligence",
+        "text": "Assistants and automations that take care of repetitive tasks."
       },
       "data": {
-        "title": "Data analysis",
-        "headline": "We build decisions grounded in data",
-        "description": "We analyze, clean, and organize data so you can make the best decisions for your business."
+        "title": "Data",
+        "text": "We bring your information together so you can decide with clear numbers."
       },
       "apps": {
-        "title": "App development",
-        "headline": "We build custom apps",
-        "description": "Work from anywhere, right from the palm of your hand, we build apps tailored to your needs."
-      }
-    }
-  },
-  "whoWeAre": {
-    "eyebrow": "Who we are",
-    "headline": "Built in the city where we grew up.",
-    "body": "We founded Connecta in Guatemala City to build the technology we always wished existed — for companies that deserve better than a template. Great design and state-of-the-art technology aren't features we add later; they're the standard we hold every product to, starting with our own.",
-    "coordinates": "14.6349° N, 90.5069° W",
-    "city": "Guatemala City",
-    "tenets": {
-      "design": {
-        "title": "Great design",
-        "description": "Design turns our technology into tools you'll actually want to use every day."
-      },
-      "stateOfTheArt": {
-        "title": "Innovation",
-        "description": "We believe innovation is the core driver of growth."
-      },
-      "unique": {
-        "title": "Unique experiences",
-        "description": "We build custom technology that feels unique and just works, right from day one."
+        "title": "Apps",
+        "text": "Your operation on the phone, wherever your team and customers are."
       }
     },
-    "founders": {
-      "role": "Co-founder"
-    }
-  },
-  "products": {
-    "title": "Our products",
     "business": {
-      "badge": "Connecta Business",
-      "title": "Software for healthcare clinics",
-      "description": "Connecta Business gives doctors and clinic managers control of their operation. From billing patients, generating invoices, managing payments, to following up on appointments and patients, all in one place.",
-      "cta": "Visit Connecta Business",
-      "mockupCaption": "Connecta Business — dashboard preview"
+      "text": "Answer WhatsApp messages with an AI assistant and manage customers, invoices, payments and appointments in one place.",
+      "cta": "Discover Business"
+    },
+    "process": {
+      "title": "How we work",
+      "understand": {
+        "title": "Understand",
+        "text": "We listen to how you work and what slows you down."
+      },
+      "identify": {
+        "title": "Identify",
+        "text": "We find where time gets lost."
+      },
+      "propose": {
+        "title": "Propose",
+        "text": "We show you a solution made for you."
+      },
+      "build": {
+        "title": "Build together",
+        "text": "We get it running with your team."
+      }
+    },
+    "studio": {
+      "title": "From the city where we grew up.",
+      "text": "We founded Connecta in Guatemala City to build the technology we always wished existed."
+    },
+    "contact": {
+      "title": "Which task takes up most of your time?",
+      "email": "You can also write to us at"
     }
   },
   "hero": {
@@ -145,33 +134,20 @@
     }
   },
   "contact": {
-    "label": "Contact Us",
-    "title": "Ready to transform your company?",
-    "description": "Fill out the form and we'll get in touch with you,",
-    "emailNote": "or send us and email to:",
-    "socials": {
-      "label": "Follow us",
-      "facebook": "Follow us on Facebook",
-      "instagram": "Follow us on Instagram",
-      "linkedin": "Follow us on LinkedIn"
-    },
     "form": {
       "name": "Name",
-      "namePlaceholder": "John Doe",
+      "namePlaceholder": "Ana López",
       "email": "Email",
-      "emailPlaceholder": "john@clinic.com",
-      "message": "Message",
-      "messagePlaceholder": "Tell us about your clinic...",
-      "submit": "Send Message",
-      "sending": "Sending...",
-      "success": "Thank you! Your message has been sent successfully.",
-      "error": "Oops! Something went wrong. Please try again."
+      "emailPlaceholder": "ana@business.com",
+      "message": "Tell us about it",
+      "messagePlaceholder": "Copying WhatsApp orders into Excel…",
+      "submit": "Send",
+      "sending": "Sending…",
+      "success": "Thank you! We got your message and will write to you soon.",
+      "error": "We couldn't send your message. Please try again."
     }
   },
   "footer": {
-    "tagline": "A tech company.",
-    "madeIn": "Made in Guatemala",
-    "rights": "All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service"
   },
@@ -194,7 +170,6 @@
     }
   },
   "business": {
-    "login": "Sign in",
     "lead": "From inquiry",
     "start": "to payment.",
     "subtitle": "Answer WhatsApp messages with an AI assistant and manage customers, invoices and payments in one place.",
@@ -239,9 +214,6 @@
     "whatsAssistant": "WhatsApp · Assistant",
     "back": "Back",
     "closing": "Your business with Connecta Business",
-    "privacy": "Privacy policy",
-    "terms": "Terms of service",
-    "emailPlaceholder": "ana@business.com",
     "messagePlaceholder": "I’d like to learn about…",
     "demoText": "What would you like to manage with Connecta Business?",
     "clientsLead": "Know your",
@@ -262,7 +234,6 @@
     "reply2": "You can visit our workshop. Would you like directions?",
     "question3": "Can I pick up my order today?",
     "reply3": "I’ll pass you to the team so they can check your order.",
-    "lang": "Switch to Spanish",
     "close": "Close",
     "functions": "Connecta Business features",
     "take": "Take over",
