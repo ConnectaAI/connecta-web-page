@@ -29,11 +29,11 @@ export function stripLang(pathname: string): string {
   return p || '/';
 }
 
-// ('/business', 'en') -> '/en/business'
+// GitHub Pages serves directories with a trailing slash. Keep links, the
+// prerendered paths, canonicals and sitemap entries identical.
 export function localizedPath(pathname: string, lng: Lang): string {
   const base = stripLang(pathname);
-  if (lng === 'es') return base;
-  return base === '/' ? '/en' : `/en${base}`;
+  return (lng === 'en' ? '/en' : '') + (base === '/' ? '/' : `${base}/`);
 }
 
 export function pageForPath(pathname: string): Page | undefined {
@@ -41,8 +41,6 @@ export function pageForPath(pathname: string): Page | undefined {
   return PAGES.find((p) => p.path === base);
 }
 
-// Absolute URL as served by GitHub Pages (directories get a trailing slash).
 export function absoluteUrl(pathname: string, lng: Lang): string {
-  const p = localizedPath(pathname, lng);
-  return `${SITE_URL}${p === '/' ? '/' : `${p}/`}`;
+  return SITE_URL + localizedPath(pathname, lng);
 }

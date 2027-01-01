@@ -5,6 +5,9 @@ import './brand/tokens.css'
 import i18n from './i18n'
 import App from './App.tsx'
 import { langFromPath } from './lib/routes'
+import { initAnalytics } from './lib/analytics'
+
+initAnalytics()
 
 const root = document.getElementById('root')!
 const app = (

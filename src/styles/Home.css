@@ -35,7 +35,7 @@
 /* Hero: the name is the instrument */
 .home > .home-hero {
   height: min(100svh, 110vw);
-  min-height: 640px;
+  min-height: max(640px, 500px + 14vw);
   padding: 0;
   overflow: hidden;
   background: var(--connecta-anil);
@@ -84,7 +84,7 @@
   position: absolute;
   top: clamp(118px, 19svh, 190px);
   left: var(--edge);
-  max-width: 46vw;
+  max-width: 54vw;
   pointer-events: none;
 }
 
@@ -93,8 +93,8 @@
 }
 
 .home > .home-hero h1 {
-  max-width: 6.2em;
-  font-size: clamp(46px, min(7.4vw, 14.5svh), 124px);
+  max-width: 10em;
+  font-size: clamp(44px, min(6.4vw, 10svh), 108px);
   letter-spacing: -0.055em;
   line-height: 0.93;
 }
@@ -141,6 +141,7 @@
 @media (max-width: 760px) {
   .home > .home-hero {
     height: 100svh;
+    min-height: 640px;
   }
 
   .home-hero-text {
@@ -149,11 +150,12 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    max-width: calc(100vw - 150px);
+    /* Leave room for the vertical wordmark, whose width scales with its height. */
+    max-width: calc(100vw - 44px - max(80px, 12.5svh));
   }
 
   .home > .home-hero h1 {
-    font-size: clamp(40px, 12.4vw, 60px);
+    font-size: clamp(34px, 10vw, 60px);
   }
 
   .home-hero-text p {
@@ -163,13 +165,20 @@
 
   .home-hero-text .pill {
     gap: 10px;
-    padding: 15px 18px;
-    white-space: nowrap;
+    padding: 15px clamp(10px, 4vw, 18px);
     font-size: 16px;
   }
 
   .home-hero .sound {
     display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .home-hero-text .pill {
+    font-size: 14px;
+    gap: 6px;
+    padding: 14px 10px;
   }
 }
 

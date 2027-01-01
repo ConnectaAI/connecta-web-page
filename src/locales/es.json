@@ -7,14 +7,14 @@
     "menu": "Principal"
   },
   "home": {
-    "title": "Tecnología a tu ritmo.",
-    "text": "Creamos software a medida, apps y soluciones con IA para empresas. Desde Guatemala.",
+    "title": "Software a medida e IA en Guatemala",
+    "text": "Tecnología a tu ritmo. Creamos apps y automatizamos tareas con inteligencia artificial.",
     "cta": "Cuéntanos tu proyecto",
     "sound": "Sonido de marimba",
     "services": {
-      "title": "Qué hacemos",
+      "title": "Servicios de software e IA",
       "web": {
-        "title": "Web",
+        "title": "Desarrollo web",
         "text": "Desde tu sitio hasta las plataformas internas con las que trabaja tu equipo."
       },
       "ai": {
@@ -22,11 +22,11 @@
         "text": "Asistentes y automatizaciones que se encargan de las tareas repetitivas."
       },
       "data": {
-        "title": "Datos",
+        "title": "Análisis de datos",
         "text": "Reunimos tu información para que decidas con números claros."
       },
       "apps": {
-        "title": "Apps",
+        "title": "Apps móviles",
         "text": "Tu operación en el teléfono, donde estén tu equipo y tus clientes."
       }
     },
@@ -153,12 +153,12 @@
   },
   "seo": {
     "home": {
-      "title": "Connecta — Software a medida y soluciones con IA en Guatemala",
-      "description": "Construimos el software que transforma tu operación: desarrollo web, integración de IA, análisis de datos y apps a la medida para empresas."
+      "title": "Software a medida e IA en Guatemala | Connecta",
+      "description": "Desarrollamos software a medida, plataformas web y apps móviles en Guatemala. Integramos inteligencia artificial para automatizar tareas en tu empresa."
     },
     "business": {
-      "title": "Connecta Business | Gestión de negocios y WhatsApp con IA",
-      "description": "Atiende por WhatsApp con un asistente de IA y gestiona tus clientes, facturas y pagos en una sola plataforma."
+      "title": "WhatsApp con IA para tu negocio | Connecta Business",
+      "description": "Responde por WhatsApp con un asistente de IA, agenda citas en Google Calendar y gestiona clientes, facturas y pagos con Connecta Business. Solicita una demo."
     },
     "privacy": {
       "title": "Política de privacidad | Connecta",
@@ -170,14 +170,14 @@
     }
   },
   "business": {
-    "lead": "De la consulta",
-    "start": "al cobro.",
-    "subtitle": "Atiende por WhatsApp con un asistente de IA y gestiona tus clientes, facturas y pagos en una sola plataforma.",
+    "lead": "WhatsApp con IA",
+    "start": "para tu negocio",
+    "subtitle": "De la consulta al cobro. Responde mensajes, agenda citas y gestiona clientes, facturas y pagos en un solo lugar.",
     "demo": "Solicitar una demo",
     "clients": "Clientes",
     "invoices": "Facturas",
     "payments": "Pagos",
-    "inboxTitle": "La IA responde. Tu equipo sigue la conversación.",
+    "inboxTitle": "Tu asistente de IA responde en WhatsApp",
     "inboxText": "El asistente de WhatsApp responde con la información que tú defines. Si el cliente pide hablar con alguien, tu equipo puede tomar el chat desde la bandeja.",
     "inbox": "Bandeja",
     "all": "Todas",
@@ -191,11 +191,11 @@
     "seats": "Seis personas",
     "recorded": "Pagos registrados",
     "balance": "Saldo pendiente",
-    "invoicesTitle": "Una factura por cada venta",
+    "invoicesTitle": "Facturación electrónica con FEL",
     "invoicesText": "Revisa el detalle de la venta y consulta la factura de tu cliente. Puedes emitir facturas electrónicas si tu negocio tiene habilitada la opción FEL.",
     "example": "Ejemplo",
     "invoice": "Factura",
-    "paymentsTitle": "Cada pago, al día",
+    "paymentsTitle": "Control de pagos y saldos",
     "paymentsText": "Registra pagos completos o parciales y consulta cuánto falta por cobrar. Prueba con un abono para ver cómo cambia el saldo.",
     "simulation": "Simulación",
     "paid": "Pagado",

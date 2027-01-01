@@ -28,7 +28,7 @@ for (const page of PAGES.filter((p) => p.indexable)) {
     await mkdir(dirname(file), { recursive: true });
     await writeFile(file, fill(html, head, lng));
     urls.push({ page, lng });
-    console.log(`prerendered ${path === '/' ? '/' : path + '/'}`);
+    console.log(`prerendered ${path}`);
   }
 }
 

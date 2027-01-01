@@ -1,5 +1,6 @@
 import { useState, ChangeEvent, FormEvent } from 'react';
 import { useTranslation } from 'react-i18next';
+import { trackLead } from '../lib/analytics';
 import { Arrow } from './business/Icons';
 import '../styles/ContactForm.css';
 
@@ -57,7 +58,8 @@ export default function ContactForm({ demo = false }: { demo?: boolean }) {
 
       const result = await response.json();
 
-      if (result.success) {
+      if (response.ok && result.success) {
+        trackLead(demo);
         setStatus({
           type: 'success',
           message: t('contact.form.success'),

@@ -1,7 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import ContactForm from '../ContactForm';
-
-const EMAIL = 'soporte@connectaia.com';
+import { EMAIL } from '../../lib/company';
 
 export default function Contact() {
   const { t } = useTranslation(undefined, { keyPrefix: 'home.contact' });
