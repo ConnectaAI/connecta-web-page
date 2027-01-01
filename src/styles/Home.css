@@ -173,12 +173,19 @@
   }
 }
 
-/* Services: one cord draws each of them */
+/* Services: the index stays in place while scrolling draws each one with the cord */
 .home > .home-services {
-  min-height: min(100svh, 74vw + 160px);
-  padding-bottom: 0;
-  overflow: hidden;
+  height: 420svh;
+  padding: 0;
   background: var(--connecta-anil-claro);
+}
+
+.home-services .stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  padding: clamp(84px, 15svh, 150px) var(--edge) 0;
+  overflow: clip;
 }
 
 .home > .home-services h2 {
@@ -190,19 +197,17 @@
   position: relative;
   z-index: 1;
   width: 50vw;
-  margin-top: clamp(24px, 4svh, 44px);
-  padding-bottom: clamp(130px, 19svh, 200px);
+  margin-top: clamp(8px, 4svh, 44px);
   list-style: none;
 }
 
 .home-services button {
   display: block;
-  width: 100%;
   padding: 0.09em 0;
   border: 0;
   background: none;
   color: color-mix(in srgb, var(--connecta-anil) 62%, var(--connecta-anil-claro));
-  font: 600 clamp(38px, min(4.9vw, 8.8svh), 84px) / 1.02 var(--connecta-titulos);
+  font: 600 clamp(24px, min(4.9vw, 8.8svh), 84px) / 1.02 var(--connecta-titulos);
   letter-spacing: -0.05em;
   text-align: left;
   cursor: pointer;
@@ -263,18 +268,41 @@
   fill: var(--connecta-grana);
 }
 
-@media (max-width: 760px) {
-  .home > .home-services {
-    min-height: 0;
+@media (orientation: portrait) {
+  .home-services .stage {
+    padding-top: 92px;
   }
 
   .home-services ul {
-    width: 100%;
-    padding-bottom: 290px;
+    width: auto;
+    margin-top: 18px;
   }
 
   .home-services button {
-    font-size: clamp(36px, 10.6vw, 54px);
+    font-size: min(9.2vw, 5.4svh);
+  }
+}
+
+/* Phones on their side */
+@media (max-height: 480px) and (orientation: landscape) {
+  .home-services .stage {
+    padding-top: 72px;
+  }
+
+  .home-services ul {
+    margin-top: 6px;
+  }
+
+  .home-services button {
+    font-size: 22px;
+  }
+
+  .home-services li p::before {
+    height: 2px;
+  }
+
+  .home-services li p::after {
+    height: 6px;
   }
 }
 
