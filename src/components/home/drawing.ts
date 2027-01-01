@@ -88,7 +88,10 @@ export function mountDrawing(section: HTMLElement, onActive: (index: number) => 
   const travel = () => section.offsetHeight - stage.offsetHeight + lead();
 
   function paint() {
-    const progress = clamp((lead() - section.getBoundingClientRect().top) / travel()) * count;
+    // A queued scroll can fire after navigation detaches the section.
+    const distance = travel();
+    if (!shapes.length || distance <= 0) return;
+    const progress = clamp((lead() - section.getBoundingClientRect().top) / distance) * count;
     const index = Math.min(count - 1, Math.floor(progress));
     const t = still.matches ? 1 : progress - index;
     onActive(index);

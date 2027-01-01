@@ -7,14 +7,14 @@
     "menu": "Main"
   },
   "home": {
-    "title": "Technology in tune with you.",
-    "text": "We build custom software, apps and AI solutions for businesses. From Guatemala.",
+    "title": "Custom software and AI from Guatemala",
+    "text": "Technology in tune with you. We build web and mobile apps and automate everyday tasks with AI.",
     "cta": "Start a project",
     "sound": "Marimba sound",
     "services": {
-      "title": "What we do",
+      "title": "Software and AI services",
       "web": {
-        "title": "Web",
+        "title": "Web development",
         "text": "From your website to the internal platforms your team works with."
       },
       "ai": {
@@ -22,11 +22,11 @@
         "text": "Assistants and automations that take care of repetitive tasks."
       },
       "data": {
-        "title": "Data",
+        "title": "Data analytics",
         "text": "We bring your information together so you can decide with clear numbers."
       },
       "apps": {
-        "title": "Apps",
+        "title": "Mobile apps",
         "text": "Your operation on the phone, wherever your team and customers are."
       }
     },
@@ -153,12 +153,12 @@
   },
   "seo": {
     "home": {
-      "title": "Connecta — Custom software and AI solutions from Guatemala",
-      "description": "We build the software that transforms your operation: web development, AI integration, data analytics and custom apps for businesses."
+      "title": "Custom software and AI from Guatemala | Connecta",
+      "description": "Based in Guatemala, we build custom software, web platforms and mobile apps. We integrate AI to automate everyday tasks for your business."
     },
     "business": {
-      "title": "Connecta Business | Business management and AI for WhatsApp",
-      "description": "Answer WhatsApp messages with an AI assistant and manage customers, invoices and payments in one place."
+      "title": "AI for WhatsApp and business management | Connecta Business",
+      "description": "Answer WhatsApp messages with AI, book appointments in Google Calendar and manage customers, invoices and payments with Connecta Business. Request a demo."
     },
     "privacy": {
       "title": "Privacy Policy | Connecta",
@@ -170,14 +170,14 @@
     }
   },
   "business": {
-    "lead": "From inquiry",
-    "start": "to payment.",
-    "subtitle": "Answer WhatsApp messages with an AI assistant and manage customers, invoices and payments in one place.",
+    "lead": "WhatsApp AI",
+    "start": "for your business",
+    "subtitle": "From inquiry to payment. Reply to messages, book appointments and manage customers, invoices and payments in one place.",
     "demo": "Request a demo",
     "clients": "Customers",
     "invoices": "Invoices",
     "payments": "Payments",
-    "inboxTitle": "AI replies. Your team can step in.",
+    "inboxTitle": "Your AI assistant answers on WhatsApp",
     "inboxText": "Your assistant replies using the information you provide. When customers ask for a person, your team takes over in the inbox.",
     "inbox": "Inbox",
     "all": "All",
@@ -191,11 +191,11 @@
     "seats": "Seats six",
     "recorded": "Payments",
     "balance": "Balance due",
-    "invoicesTitle": "An invoice for each sale",
+    "invoicesTitle": "Electronic invoicing with FEL",
     "invoicesText": "Review sale details and access the customer’s invoice. Electronic invoicing is available for businesses with FEL enabled.",
     "example": "Example",
     "invoice": "Invoice",
-    "paymentsTitle": "Track each payment",
+    "paymentsTitle": "Track payments and balances",
     "paymentsText": "Record full or partial payments and see what’s left to collect. Try a payment to see the balance change.",
     "simulation": "Simulation",
     "paid": "Paid",

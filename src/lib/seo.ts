@@ -1,5 +1,6 @@
 import type { TFunction } from 'i18next';
-import { LANGS, absoluteUrl, pageForPath, stripLang, type Lang } from './routes';
+import { EMAIL, SOCIALS } from './company';
+import { LANGS, SITE_URL, absoluteUrl, pageForPath, type Lang, type Page } from './routes';
 
 export interface HeadTag {
   tag: 'meta' | 'link';
@@ -11,9 +12,53 @@ export interface HeadTag {
 export interface PageSeo {
   title: string;
   tags: HeadTag[];
+  jsonLd?: string;
 }
 
 const OG_LOCALE: Record<Lang, string> = { es: 'es_GT', en: 'en_US' };
+
+function structuredData(page: Page, url: string, description: string, lng: Lang) {
+  const root = SITE_URL + '/';
+  const organization = {
+    '@type': 'Organization',
+    '@id': root + '#organization',
+    name: 'Connecta',
+    url: root,
+    logo: SITE_URL + '/apple-touch-icon.png',
+    email: EMAIL,
+    sameAs: SOCIALS.map(({ href }) => href),
+  };
+  const context = 'https://schema.org';
+  if (page.key === 'home') {
+    return {
+      '@context': context,
+      '@graph': [
+        organization,
+        {
+          '@type': 'WebSite',
+          '@id': root + '#website',
+          name: 'Connecta',
+          url: root,
+          inLanguage: LANGS,
+          publisher: { '@id': organization['@id'] },
+        },
+      ],
+    };
+  }
+  if (page.key === 'business') {
+    return {
+      '@context': context,
+      '@type': 'SoftwareApplication',
+      '@id': SITE_URL + '/business/#software',
+      name: 'Connecta Business',
+      applicationCategory: 'BusinessApplication',
+      url,
+      inLanguage: lng,
+      description,
+      publisher: organization,
+    };
+  }
+}
 
 // Single source of truth for per-page head tags: the prerender script turns
 // it into HTML, the client Seo component applies it on navigation.
@@ -27,10 +72,12 @@ export function seoFor(pathname: string, lng: Lang, t: TFunction): PageSeo {
     };
   }
 
-  const base = stripLang(pathname);
+  const base = page.path;
   const title = t(`seo.${page.key}.title`);
   const description = t(`seo.${page.key}.description`);
   const url = absoluteUrl(base, lng);
+  const data = structuredData(page, url, description, lng);
+  const image = `${SITE_URL}/social/${page.key}-${lng}.png`;
 
   const meta = (name: string, content: string): HeadTag => ({ tag: 'meta', match: { name }, attrs: { content } });
   const og = (property: string, content: string): HeadTag => ({ tag: 'meta', match: { property }, attrs: { content } });
@@ -42,9 +89,11 @@ export function seoFor(pathname: string, lng: Lang, t: TFunction): PageSeo {
 
   return {
     title,
+    // A literal closing script tag in translated text must stay inside JSON.
+    jsonLd: data && JSON.stringify(data).replace(/</g, '\\u003c'),
     tags: [
       meta('description', description),
-      meta('robots', 'index,follow'),
+      meta('robots', 'index,follow,max-image-preview:large'),
       { tag: 'link', match: { rel: 'canonical' }, attrs: { href: url } },
       ...LANGS.map((l) => alternate(l, absoluteUrl(base, l))),
       alternate('x-default', absoluteUrl(base, 'es')),
@@ -54,9 +103,17 @@ export function seoFor(pathname: string, lng: Lang, t: TFunction): PageSeo {
       og('og:description', description),
       og('og:url', url),
       og('og:locale', OG_LOCALE[lng]),
-      meta('twitter:card', 'summary'),
+      og('og:locale:alternate', OG_LOCALE[lng === 'es' ? 'en' : 'es']),
+      og('og:image', image),
+      og('og:image:type', 'image/png'),
+      og('og:image:width', '1200'),
+      og('og:image:height', '630'),
+      og('og:image:alt', title),
+      meta('twitter:card', 'summary_large_image'),
       meta('twitter:title', title),
       meta('twitter:description', description),
+      meta('twitter:image', image),
+      meta('twitter:image:alt', title),
     ],
   };
 }
@@ -64,7 +121,7 @@ export function seoFor(pathname: string, lng: Lang, t: TFunction): PageSeo {
 const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-export function headToHtml({ title, tags }: PageSeo): string {
+export function headToHtml({ title, tags, jsonLd }: PageSeo): string {
   const lines = [`<title>${escapeHtml(title)}</title>`];
   for (const { tag, match, attrs } of tags) {
     const all = Object.entries({ ...match, ...attrs })
@@ -72,12 +129,23 @@ export function headToHtml({ title, tags }: PageSeo): string {
       .join(' ');
     lines.push(`<${tag} ${all} />`);
   }
+  if (jsonLd) lines.push(`<script id="site-schema" type="application/ld+json">${jsonLd}</script>`);
   return lines.join('\n  ');
 }
 
 // Client-side counterpart of headToHtml: updates the tags already in <head>.
-export function applyHead({ title, tags }: PageSeo): void {
+export function applyHead({ title, tags, jsonLd }: PageSeo): void {
   document.title = title;
+  const schema = document.head.querySelector('#site-schema');
+  if (jsonLd) {
+    const script = schema ?? document.createElement('script');
+    script.id = 'site-schema';
+    script.setAttribute('type', 'application/ld+json');
+    script.textContent = jsonLd;
+    if (!schema) document.head.appendChild(script);
+  } else {
+    schema?.remove();
+  }
   const managed = new Set<string>();
 
   for (const { tag, match, attrs } of tags) {

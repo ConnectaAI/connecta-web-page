@@ -3,13 +3,8 @@ import { Link, useLocation } from 'react-router-dom';
 import { LEGAL_PATHS } from './LegalPage';
 import { privacyUrl } from './business/links';
 import { langFromPath, localizedPath, stripLang } from '../lib/routes';
+import { SOCIALS } from '../lib/company';
 import '../styles/Footer.css';
-
-const SOCIALS = [
-  { name: 'Instagram', href: 'https://www.instagram.com/connecta_gt/' },
-  { name: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61577365362299' },
-  { name: 'LinkedIn', href: 'https://www.linkedin.com/company/connectagt' },
-];
 
 function Footer() {
   const { t } = useTranslation();

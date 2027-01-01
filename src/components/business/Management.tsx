@@ -178,7 +178,7 @@ export default function Management({ index, go }: { index: number; go: (i: numbe
                   <h2>{t(key + 'Title')}</h2>
                   <p>{t(key + 'Text')}</p>
                 </div>
-                <div className="stage">{demos[i]}</div>
+                <div className="stage" data-nosnippet="">{demos[i]}</div>
               </article>
             ))}
           </div>

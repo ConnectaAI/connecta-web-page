@@ -35,7 +35,7 @@ export function InboxDemo() {
     setFilter(0);
   }
   return (
-    <div className="inbox">
+    <div className="inbox" data-nosnippet="">
       <div className="left">
         <h3>{t('inbox')}</h3>
         <div className="tags">

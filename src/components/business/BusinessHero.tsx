@@ -31,7 +31,7 @@ export default function BusinessHero({ request }: { request: () => void }) {
         <div className="leadHero" aria-live="polite">
           <div className="product">Connecta Business</div>
           <h1>
-            {t(current ? current + 'Lead' : 'lead')}
+            {t(current ? current + 'Lead' : 'lead')}{' '}
             <br />
             <span className="tint">{t(current ? current + 'Start' : 'start')}</span>
           </h1>

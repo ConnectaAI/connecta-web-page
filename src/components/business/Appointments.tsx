@@ -54,7 +54,7 @@ export default function Appointments() {
           </h2>
           <p>{t('calendarText')}</p>
         </div>
-        <div className="visitStage">
+        <div className="visitStage" data-nosnippet="">
           <div
             ref={panel}
             className="visitPaper started"
