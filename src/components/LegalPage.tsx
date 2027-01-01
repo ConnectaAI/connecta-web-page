@@ -90,7 +90,7 @@ function LegalPage({ kind }: { kind: LegalKind }) {
   const doc = copy[kind];
 
   return (
-    <main className="legal">
+    <main className="legal" data-bar="dark">
       <article className="legal-container">
         <h1>{doc.title}</h1>
         <p className="legal-updated">

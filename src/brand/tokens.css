@@ -1,0 +1,27 @@
+/* Marca Connecta 1.0.0. Copia de ConnectaAI/connecta-marca: no la edites aquí, cambia la marca allá. */
+@font-face {
+  font-family: 'Funnel Display';
+  src: url('fonts/FunnelDisplay-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('fonts/FunnelSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('fonts/FunnelSans-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+:root {
+  --connecta-anil: #17186B;
+  --connecta-grana: #E5173F;
+  --connecta-anil-claro: #D3D7FB;
+  --connecta-blanco: #FFFFFF;
+  --connecta-titulos: 'Funnel Display', sans-serif; /* peso 600 */
+  --connecta-textos: 'Funnel Sans', sans-serif; /* pesos 400 y 600 */
+}

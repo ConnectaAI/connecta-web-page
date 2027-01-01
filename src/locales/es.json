@@ -1,76 +1,65 @@
 {
   "nav": {
-    "home": "Inicio",
     "business": "Business",
-    "about": "Nosotros",
-    "services": "Servicios",
-    "getInTouch": "Contáctanos"
+    "login": "Iniciar sesión",
+    "lang": "Cambiar a inglés",
+    "home": "Connecta, inicio",
+    "menu": "Principal"
   },
-  "companyHero": {
-    "corner": "Guatemala, C.A.",
-    "mission": "Construimos el software que transforma tu operación.",
-    "scrollCue": "Conocer más"
-  },
-  "whatWeDo": {
-    "label": "Qué hacemos",
-    "question": "¿Qué hacemos?",
-    "title": "De software a medida a productos impulsados por IA",
-    "description": "Ayudamos a las empresas a adoptar IA, y construimos el software que la hace utilizable — desde cero cuando no existe nada todavía, o integrada en lo que ya tienen.",
-    "items": {
-      "software": {
-        "title": "Desarrollo web",
-        "headline": "Construimos plataformas web a la medida",
-        "description": "Desde crear tu sitio web hasta herramientas web que te permitirán dar un mejor servicio y modernizar tu empresa."
+  "home": {
+    "title": "Tecnología a tu ritmo.",
+    "text": "Creamos software a medida, apps y soluciones con IA para empresas. Desde Guatemala.",
+    "cta": "Cuéntanos tu proyecto",
+    "sound": "Sonido de marimba",
+    "services": {
+      "title": "Qué hacemos",
+      "web": {
+        "title": "Web",
+        "text": "Desde tu sitio hasta las plataformas internas con las que trabaja tu equipo."
       },
       "ai": {
-        "title": "Integración de IA",
-        "headline": "Construimos soluciones con IA",
-        "description": "Te ayudamos a integrar IA en tus procesos, automatizando tareas y acelarando tu empresa, implementa las herramientas más nuevas del mercado."
+        "title": "Inteligencia artificial",
+        "text": "Asistentes y automatizaciones que se encargan de las tareas repetitivas."
       },
       "data": {
-        "title": "Análisis de datos",
-        "headline": "Construimos decisiones basadas en datos",
-        "description": "Te ayudamos a tromar decisiones basads en datos, organizamos y transormamos la información en insights que te permitirán comprender mejor al mercado."
+        "title": "Datos",
+        "text": "Reunimos tu información para que decidas con números claros."
       },
       "apps": {
         "title": "Apps",
-        "headline": "Construimos aplicaciones a la medida",
-        "description": "Trabaja desde cualquier lugar desde la palma de tu mano, construimos apps adaptadas a tus necesidades y a tu negocio."
-      }
-    }
-  },
-  "whoWeAre": {
-    "eyebrow": "Quiénes somos",
-    "headline": "Desde la ciudad donde crecimos.",
-    "body": "Fundamos Connecta en la Ciudad de Guatemala para crear la tecnología que siempre quisimos que existiera. Creemos en el talento de la región, y la capacidad para desarrollar tecnología de punta, integrado en cada producto que construimos.",
-    "coordinates": "14.6349° N, 90.5069° O",
-    "city": "Ciudad de Guatemala",
-    "tenets": {
-      "design": {
-        "title": "Diseño",
-        "description": "El diseño transforma nuestra tecnología en las herramientas que querrás utilizar todos los días."
-      },
-      "stateOfTheArt": {
-        "title": "Innovación",
-        "description": "Creemos en la innovación como base fundamental para el desarrollo."
-      },
-      "unique": {
-        "title": "Experiencias únicas",
-        "description": "Desde una interfaz intuitiva, creamos tecnología a la medida que se siente única y funciona, desde el primer día."
+        "text": "Tu operación en el teléfono, donde estén tu equipo y tus clientes."
       }
     },
-    "founders": {
-      "role": "Cofundador"
-    }
-  },
-  "products": {
-    "title": "Nuestros productos",
     "business": {
-      "badge": "Connecta Business",
-      "title": "Software para clínicas de salud",
-      "description": "Connecta Business le da a doctores y administradores el control de su operación. Desde cobrar a pacientes, generar facturas, gestionar pagos, y dar seguimiento, todo en un solo lugar.",
-      "cta": "Visita Connecta Business",
-      "mockupCaption": "Connecta Business — vista previa del panel"
+      "text": "Atiende por WhatsApp con un asistente de IA y gestiona clientes, facturas, pagos y citas en un solo lugar.",
+      "cta": "Conoce Business"
+    },
+    "process": {
+      "title": "Cómo trabajamos",
+      "understand": {
+        "title": "Entender",
+        "text": "Escuchamos cómo trabajas y qué te frena."
+      },
+      "identify": {
+        "title": "Identificar",
+        "text": "Buscamos dónde se pierde tiempo."
+      },
+      "propose": {
+        "title": "Proponer",
+        "text": "Te mostramos una solución a tu medida."
+      },
+      "build": {
+        "title": "Implementar juntos",
+        "text": "La ponemos a andar con tu equipo."
+      }
+    },
+    "studio": {
+      "title": "Desde la ciudad donde crecimos.",
+      "text": "Fundamos Connecta en la Ciudad de Guatemala para crear la tecnología que siempre quisimos que existiera."
+    },
+    "contact": {
+      "title": "¿Qué tarea te quita más tiempo?",
+      "email": "También puedes escribirnos a"
     }
   },
   "hero": {
@@ -145,33 +134,20 @@
     }
   },
   "contact": {
-    "label": "Contáctanos",
-    "title": "¿Listo para transformar tu operación?",
-    "description": "Llena el formulario y nos pondremos en contacto contigo,",
-    "emailNote": "o envíanos un correo a:",
-    "socials": {
-      "label": "Síguenos",
-      "facebook": "Síguenos en Facebook",
-      "instagram": "Síguenos en Instagram",
-      "linkedin": "Síguenos en LinkedIn"
-    },
     "form": {
       "name": "Nombre",
-      "namePlaceholder": "Juan Pérez",
-      "email": "Email",
-      "emailPlaceholder": "juan@clinica.com",
-      "message": "Mensaje",
-      "messagePlaceholder": "Cuéntanos sobre tu clínica...",
-      "submit": "Enviar Mensaje",
-      "sending": "Enviando...",
-      "success": "¡Gracias! Su mensaje ha sido enviado exitosamente.",
-      "error": "¡Ups! Algo salió mal. Por favor, inténtelo de nuevo."
+      "namePlaceholder": "Ana López",
+      "email": "Correo",
+      "emailPlaceholder": "ana@negocio.com",
+      "message": "Cuéntanos",
+      "messagePlaceholder": "Pasar pedidos de WhatsApp a Excel…",
+      "submit": "Enviar",
+      "sending": "Enviando…",
+      "success": "¡Gracias! Recibimos tu mensaje y te escribiremos pronto.",
+      "error": "No pudimos enviar tu mensaje. Inténtalo de nuevo."
     }
   },
   "footer": {
-    "tagline": "Una empresa de tecnología.",
-    "madeIn": "Hecho en Guatemala",
-    "rights": "Todos los derechos reservados.",
     "privacy": "Política de privacidad",
     "terms": "Términos de servicio"
   },
@@ -181,8 +157,8 @@
       "description": "Construimos el software que transforma tu operación: desarrollo web, integración de IA, análisis de datos y apps a la medida para empresas."
     },
     "business": {
-      "title": "Connecta Business — Software de gestión para clínicas",
-      "description": "Administra tu clínica y toma decisiones inteligentes con Connecta Business. Todo integrado, todo simple. Solicita una demo."
+      "title": "Connecta Business | Gestión de negocios y WhatsApp con IA",
+      "description": "Atiende por WhatsApp con un asistente de IA y gestiona tus clientes, facturas y pagos en una sola plataforma."
     },
     "privacy": {
       "title": "Política de privacidad | Connecta",
@@ -192,5 +168,98 @@
       "title": "Términos de servicio | Connecta",
       "description": "Condiciones de uso del asistente de WhatsApp y la bandeja de Connecta para empresas, organizaciones y profesionales."
     }
+  },
+  "business": {
+    "lead": "De la consulta",
+    "start": "al cobro.",
+    "subtitle": "Atiende por WhatsApp con un asistente de IA y gestiona tus clientes, facturas y pagos en una sola plataforma.",
+    "demo": "Solicitar una demo",
+    "clients": "Clientes",
+    "invoices": "Facturas",
+    "payments": "Pagos",
+    "inboxTitle": "La IA responde. Tu equipo sigue la conversación.",
+    "inboxText": "El asistente de WhatsApp responde con la información que tú defines. Si el cliente pide hablar con alguien, tu equipo puede tomar el chat desde la bandeja.",
+    "inbox": "Bandeja",
+    "all": "Todas",
+    "assistant": "Asistente",
+    "team": "Equipo",
+    "clientsTitle": "El historial de cada cliente",
+    "clientsText": "Consulta los datos de tus clientes, revisa sus compras y encuentra los saldos pendientes antes de volver a atenderlos.",
+    "profile": "Ficha de cliente",
+    "lastPurchase": "Última compra",
+    "table": "Mesa de cedro",
+    "seats": "Seis personas",
+    "recorded": "Pagos registrados",
+    "balance": "Saldo pendiente",
+    "invoicesTitle": "Una factura por cada venta",
+    "invoicesText": "Revisa el detalle de la venta y consulta la factura de tu cliente. Puedes emitir facturas electrónicas si tu negocio tiene habilitada la opción FEL.",
+    "example": "Ejemplo",
+    "invoice": "Factura",
+    "paymentsTitle": "Cada pago, al día",
+    "paymentsText": "Registra pagos completos o parciales y consulta cuánto falta por cobrar. Prueba con un abono para ver cómo cambia el saldo.",
+    "simulation": "Simulación",
+    "paid": "Pagado",
+    "full": "Saldo total",
+    "record": "Registrar pago de {{amount}}",
+    "toAgenda": "Ir a la agenda",
+    "appointments": "Citas",
+    "from": "De WhatsApp a",
+    "calendarText": "El asistente consulta tu calendario y propone horarios por WhatsApp. Solo registra la cita cuando tu cliente confirma.",
+    "chooseDay": "Elige un día de enero de 2027",
+    "ai": "Asistente de IA",
+    "confirmQuestion": "¿Confirmas tu visita al taller?",
+    "duration": "30 minutos · Hora de Guatemala",
+    "month": "ENE",
+    "confirmed": "Cita confirmada",
+    "whatsAssistant": "WhatsApp · Asistente",
+    "back": "Atrás",
+    "closing": "Tu negocio con Connecta Business",
+    "messagePlaceholder": "Me interesa conocer…",
+    "demoText": "Cuéntanos qué te gustaría gestionar con Connecta Business.",
+    "clientsLead": "Conoce a",
+    "clientsStart": "tus clientes.",
+    "clientsSubtitle": "Revisa qué compró cada cliente, cuánto ha pagado y qué saldo tiene pendiente antes de volver a atenderlo.",
+    "invoicesLead": "De la venta",
+    "invoicesStart": "a la factura.",
+    "invoicesSubtitle": "Consulta los detalles de cada venta. Si tu negocio tiene habilitada la opción FEL, también puedes emitir facturas electrónicas.",
+    "paymentsLead": "Cada pago,",
+    "paymentsStart": "al día.",
+    "paymentsSubtitle": "Registra un abono o un pago completo y revisa cuánto te queda por cobrar a cada cliente.",
+    "question0": "¿Hacen mesas a medida?",
+    "reply0": "Sí. ¿Para cuántas personas la necesitas?",
+    "handoff0": "Para seis. ¿Puedo hablar con alguien para cotizarla?",
+    "question1": "¿Qué tipo de muebles hacen?",
+    "reply1": "Fabricamos mesas, escritorios y estantes a medida.",
+    "question2": "¿Dónde puedo ver las mesas?",
+    "reply2": "Puedes visitar nuestro taller. ¿Te comparto la ubicación?",
+    "question3": "¿Puedo recoger mi pedido hoy?",
+    "reply3": "Te paso con el equipo para que revise tu pedido.",
+    "close": "Cerrar",
+    "functions": "Funciones de Connecta Business",
+    "take": "Tomar conversación",
+    "giveBack": "Devolver al asistente",
+    "conversation": "Conversación",
+    "assigned": "Conversación asignada al equipo",
+    "asks": "El cliente solicita hablar con tu equipo",
+    "active": "Asistente activo",
+    "agent": "Claro, soy Marta. ¿Qué tipo de madera buscas?",
+    "wood": "Me gustaría que fuera de cedro.",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "settled": "Saldo pagado",
+    "step": "Paso {{n}} de 4",
+    "draft": "¿Puedo visitar el taller el {{day}} {{date}} a las {{hour}}?",
+    "date": "{{day}} {{date}} de enero",
+    "offer": "A las {{hour}} no hay espacio. ¿Qué hora te queda bien?",
+    "pickTime": "Elige una hora",
+    "check": "Consultar disponibilidad",
+    "confirm": "Sí, confirmo",
+    "again": "Probar otra cita",
+    "done": "¡Listo, Ana! Te esperamos el {{day}} a las {{hour}}. Tu referencia es {{ref}}.",
+    "mon": "Lunes",
+    "tue": "Martes",
+    "wed": "Miércoles",
+    "thu": "Jueves",
+    "fri": "Viernes"
   }
 }

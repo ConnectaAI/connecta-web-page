@@ -1,6 +1,5 @@
 import { ReactNode } from 'react';
-import { LazyMotion, domAnimation } from 'motion/react';
-import Navbar from './Navbar';
+import Header from './Header';
 import Footer from './Footer';
 
 interface LayoutProps {
@@ -9,11 +8,11 @@ interface LayoutProps {
 
 function Layout({ children }: LayoutProps) {
   return (
-    <LazyMotion features={domAnimation}>
-      <Navbar />
+    <>
+      <Header />
       {children}
       <Footer />
-    </LazyMotion>
+    </>
   );
 }
 
